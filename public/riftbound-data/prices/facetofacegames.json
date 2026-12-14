@@ -275,7 +275,7 @@
       "NM",
       0,
       249,
-      true
+      false
      ],
      [
       "PL",
@@ -1041,7 +1041,7 @@
       "NM",
       0,
       1799,
-      true
+      false
      ],
      [
       "PL",
@@ -11315,7 +11315,7 @@
       "NM",
       0,
       499,
-      true
+      false
      ],
      [
       "PL",
@@ -11335,7 +11335,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "PL",
@@ -13543,7 +13543,7 @@
       "NM",
       0,
       149,
-      true
+      false
      ],
      [
       "PL",
@@ -18105,7 +18105,7 @@
       "NM",
       0,
       6499,
-      true
+      false
      ],
      [
       "PL",
@@ -24489,7 +24489,7 @@
       "NM",
       0,
       449,
-      true
+      false
      ],
      [
       "PL",
@@ -24609,7 +24609,7 @@
       "NM",
       0,
       2999,
-      true
+      false
      ],
      [
       "PL",
@@ -24629,7 +24629,7 @@
       "NM",
       0,
       3799,
-      true
+      false
      ],
      [
       "PL",
@@ -28415,7 +28415,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "PL",
@@ -30179,7 +30179,7 @@
       "NM",
       0,
       149,
-      true
+      false
      ],
      [
       "PL",
@@ -30751,7 +30751,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "PL",
@@ -32351,7 +32351,7 @@
       "NM",
       0,
       2199,
-      true
+      false
      ],
      [
       "PL",
@@ -32444,7 +32444,7 @@
   ]
  },
  "currency": "CAD",
- "generated_at": "2026-12-13T01:18:16+00:00",
+ "generated_at": "2026-12-14T01:05:53+00:00",
  "product_url_template": "https://facetofacegames.com/products/{handle}",
  "retailer_id": "facetofacegames",
  "schema_version": 1
