@@ -5655,7 +5655,7 @@
       "NM",
       0,
       200,
-      true
+      false
      ],
      [
       "SP",
@@ -6663,7 +6663,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "SP",
@@ -6871,7 +6871,7 @@
       "NM",
       0,
       300,
-      true
+      false
      ],
      [
       "SP",
@@ -6949,7 +6949,7 @@
       "NM",
       0,
       350,
-      true
+      false
      ],
      [
       "SP",
@@ -10963,7 +10963,7 @@
       "NM",
       0,
       300,
-      true
+      false
      ],
      [
       "SP",
@@ -11599,7 +11599,7 @@
       "NM",
       0,
       100,
-      true
+      false
      ],
      [
       "SP",
@@ -14987,7 +14987,7 @@
       "NM",
       0,
       600,
-      true
+      false
      ],
      [
       "SP",
@@ -17593,7 +17593,7 @@
       "NM",
       0,
       200,
-      true
+      false
      ],
      [
       "SP",
@@ -17969,7 +17969,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "SP",
@@ -25349,7 +25349,7 @@
       "NM",
       0,
       150,
-      true
+      false
      ],
      [
       "SP",
@@ -26691,7 +26691,7 @@
       "NM",
       0,
       200,
-      true
+      false
      ],
      [
       "SP",
@@ -29193,7 +29193,7 @@
       "NM",
       0,
       400,
-      true
+      false
      ],
      [
       "SP",
@@ -29349,7 +29349,7 @@
       "NM",
       0,
       5400,
-      true
+      false
      ],
      [
       "SP",
@@ -36341,7 +36341,7 @@
       "NM",
       0,
       250,
-      true
+      false
      ],
      [
       "SP",
@@ -38105,7 +38105,7 @@
       "NM",
       0,
       200,
-      true
+      false
      ],
      [
       "SP",
@@ -38339,7 +38339,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "SP",
@@ -40753,7 +40753,7 @@
       "NM",
       0,
       200,
-      true
+      false
      ],
      [
       "SP",
@@ -41695,7 +41695,7 @@
       "NM",
       0,
       20500,
-      true
+      false
      ],
      [
       "SP",
@@ -42338,7 +42338,7 @@
   ]
  },
  "currency": "CAD",
- "generated_at": "2026-12-21T19:12:04+00:00",
+ "generated_at": "2026-12-22T16:57:34+00:00",
  "product_url_template": "https://store.401games.ca/products/{handle}",
  "retailer_id": "games401",
  "schema_version": 1

@@ -2083,7 +2083,7 @@
       "NM",
       0,
       99,
-      true
+      false
      ],
      [
       "PL",
@@ -15061,7 +15061,7 @@
       "NM",
       0,
       99,
-      true
+      false
      ],
      [
       "PL",
@@ -16935,7 +16935,7 @@
       "NM",
       0,
       2899,
-      true
+      false
      ],
      [
       "PL",
@@ -22185,7 +22185,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "PL",
@@ -32444,7 +32444,7 @@
   ]
  },
  "currency": "CAD",
- "generated_at": "2026-12-21T19:12:01+00:00",
+ "generated_at": "2026-12-22T16:57:30+00:00",
  "product_url_template": "https://facetofacegames.com/products/{handle}",
  "retailer_id": "facetofacegames",
  "schema_version": 1
