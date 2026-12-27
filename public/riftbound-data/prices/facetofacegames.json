@@ -827,7 +827,7 @@
       "NM",
       0,
       199,
-      true
+      false
      ],
      [
       "PL",
@@ -1061,7 +1061,7 @@
       "NM",
       0,
       49,
-      true
+      false
      ],
      [
       "PL",
@@ -1141,7 +1141,7 @@
       "NM",
       0,
       49,
-      true
+      false
      ],
      [
       "PL",
@@ -1221,7 +1221,7 @@
       "NM",
       0,
       799,
-      true
+      false
      ],
      [
       "PL",
@@ -1399,7 +1399,7 @@
       "NM",
       0,
       499,
-      true
+      false
      ],
      [
       "PL",
@@ -1951,7 +1951,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "PL",
@@ -2979,7 +2979,7 @@
       "NM",
       0,
       399,
-      true
+      false
      ],
      [
       "PL",
@@ -3885,7 +3885,7 @@
       "NM",
       0,
       99,
-      true
+      false
      ],
      [
       "PL",
@@ -3925,7 +3925,7 @@
       "NM",
       0,
       199,
-      true
+      false
      ],
      [
       "PL",
@@ -4465,7 +4465,7 @@
       "NM",
       0,
       49,
-      true
+      false
      ],
      [
       "PL",
@@ -5157,7 +5157,7 @@
       "NM",
       0,
       49,
-      true
+      false
      ],
      [
       "PL",
@@ -5493,7 +5493,7 @@
       "NM",
       0,
       499,
-      true
+      false
      ],
      [
       "PL",
@@ -5969,7 +5969,7 @@
       "NM",
       0,
       149,
-      true
+      false
      ],
      [
       "PL",
@@ -6667,7 +6667,7 @@
       "NM",
       0,
       199,
-      true
+      false
      ],
      [
       "PL",
@@ -6707,7 +6707,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "PL",
@@ -7129,7 +7129,7 @@
       "NM",
       0,
       349,
-      true
+      false
      ],
      [
       "PL",
@@ -7377,7 +7377,7 @@
       "NM",
       0,
       599,
-      false
+      true
      ],
      [
       "PL",
@@ -7799,7 +7799,7 @@
       "NM",
       0,
       75,
-      true
+      false
      ],
      [
       "PL",
@@ -7839,7 +7839,7 @@
       "NM",
       0,
       99,
-      false
+      true
      ],
      [
       "PL",
@@ -8239,7 +8239,7 @@
       "NM",
       0,
       199,
-      true
+      false
      ],
      [
       "PL",
@@ -13283,7 +13283,7 @@
       "NM",
       0,
       599,
-      true
+      false
      ],
      [
       "PL",
@@ -14487,7 +14487,7 @@
       "NM",
       0,
       199,
-      true
+      false
      ],
      [
       "PL",
@@ -18005,7 +18005,7 @@
       "NM",
       0,
       6999,
-      true
+      false
      ],
      [
       "PL",
@@ -22581,7 +22581,7 @@
       "NM",
       0,
       5999,
-      true
+      false
      ],
      [
       "PL",
@@ -27823,7 +27823,7 @@
       "NM",
       0,
       199,
-      true
+      false
      ],
      [
       "PL",
@@ -31791,7 +31791,7 @@
       "NM",
       0,
       7499,
-      true
+      false
      ],
      [
       "PL",
@@ -31811,7 +31811,7 @@
       "NM",
       0,
       5499,
-      true
+      false
      ],
      [
       "PL",
@@ -32051,7 +32051,7 @@
       "NM",
       0,
       8999,
-      true
+      false
      ],
      [
       "PL",
@@ -32444,7 +32444,7 @@
   ]
  },
  "currency": "CAD",
- "generated_at": "2026-12-26T15:45:26+00:00",
+ "generated_at": "2026-12-27T16:21:12+00:00",
  "product_url_template": "https://facetofacegames.com/products/{handle}",
  "retailer_id": "facetofacegames",
  "schema_version": 1
