@@ -275,7 +275,7 @@
       "NM",
       0,
       149,
-      true
+      false
      ],
      [
       "PL",
@@ -1281,7 +1281,7 @@
       "NM",
       0,
       6999,
-      true
+      false
      ],
      [
       "PL",
@@ -1495,7 +1495,7 @@
       "NM",
       0,
       599,
-      true
+      false
      ],
      [
       "PL",
@@ -3189,7 +3189,7 @@
       "NM",
       0,
       99,
-      true
+      false
      ],
      [
       "PL",
@@ -4025,7 +4025,7 @@
       "NM",
       0,
       6499,
-      true
+      false
      ],
      [
       "PL",
@@ -5703,7 +5703,7 @@
       "NM",
       0,
       149,
-      true
+      false
      ],
      [
       "PL",
@@ -11535,7 +11535,7 @@
       "NM",
       0,
       1199,
-      true
+      false
      ],
      [
       "PL",
@@ -15157,7 +15157,7 @@
       "NM",
       0,
       349,
-      true
+      false
      ],
      [
       "PL",
@@ -15291,7 +15291,7 @@
       "NM",
       0,
       449,
-      true
+      false
      ],
      [
       "PL",
@@ -15471,7 +15471,7 @@
       "NM",
       0,
       599,
-      true
+      false
      ],
      [
       "PL",
@@ -15551,7 +15551,7 @@
       "NM",
       0,
       1299,
-      true
+      false
      ],
      [
       "PL",
@@ -16895,7 +16895,7 @@
       "NM",
       0,
       1599,
-      true
+      false
      ],
      [
       "PL",
@@ -19489,7 +19489,7 @@
       "NM",
       0,
       149,
-      true
+      false
      ],
      [
       "PL",
@@ -21457,7 +21457,7 @@
       "NM",
       0,
       299,
-      true
+      false
      ],
      [
       "PL",
@@ -21497,7 +21497,7 @@
       "NM",
       0,
       99,
-      true
+      false
      ],
      [
       "PL",
@@ -21517,7 +21517,7 @@
       "NM",
       0,
       199,
-      true
+      false
      ],
      [
       "PL",
@@ -22341,7 +22341,7 @@
       "NM",
       0,
       599,
-      true
+      false
      ],
      [
       "PL",
@@ -25009,7 +25009,7 @@
       "NM",
       0,
       2099,
-      true
+      false
      ],
      [
       "PL",
@@ -31311,7 +31311,7 @@
       "NM",
       0,
       1099,
-      true
+      false
      ],
      [
       "PL",
@@ -32444,7 +32444,7 @@
   ]
  },
  "currency": "CAD",
- "generated_at": "2027-01-01T17:35:40+00:00",
+ "generated_at": "2027-01-02T16:25:16+00:00",
  "product_url_template": "https://facetofacegames.com/products/{handle}",
  "retailer_id": "facetofacegames",
  "schema_version": 1
